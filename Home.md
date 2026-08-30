@@ -1,5 +1,5 @@
 ```
-sudo apt install libpango1.0-dev
+sudo apt-get build-dep libgdiplus
 
 cd ~/src/libgdiplus
 make distclean
