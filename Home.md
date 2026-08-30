@@ -1,4 +1,6 @@
 ```
+sudo apt install libpango1.0-dev
+
 cd ~/src/libgdiplus
 make distclean
 ./autogen.sh --prefix=/usr --with-pango
